@@ -1,0 +1,12 @@
+{
+ "version": "11.0.0",
+ "downloads": {
+  "x64": "https://github.com/ahmedsbra/ahmed-dashboard-releases/releases/download/v11.0.0/AhmedDashboard-Setup-x64.exe",
+  "x86": "https://github.com/ahmedsbra/ahmed-dashboard-releases/releases/download/v11.0.0/AhmedDashboard-Setup-x86.exe"
+ },
+ "sizes": { "x64": 117485939, "x86": 110463571 },
+ "sha256": {
+  "x64": "c4d998f08a40eb138eb05d20aadcd54c6ced78ce611e2651b314356e4e50e29e",
+  "x86": "8a8ea2bb16abc68dcc6651a659d10be72e383d35a4ffad351ea2d039b0ea7d72"
+ }
+}
